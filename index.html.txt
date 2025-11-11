@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Еволюція Професійної Освіти: Польща та Україна</title>
+    <!-- Підключення Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Підключення шрифту Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Плавна прокрутка */
+        html {
+            scroll-behavior: smooth;
+        }
+        /* Застосування шрифту Inter */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Навігація -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Логотип/Назва сайту -->
+            <a href="#home" class="text-2xl font-bold text-indigo-600">Освітні Реформи</a>
+            
+            <!-- Навігація для десктопів -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#home" class="text-gray-600 hover:text-indigo-600 transition duration-300">Головна</a>
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">Про мене</a>
+                <a href="#evolution" class="text-gray-600 hover:text-indigo-600 transition duration-300">Еволюція (ПЛ)</a>
+                <a href="#analysis" class="text-gray-600 hover:text-indigo-600 transition duration-300">Аналіз (УА)</a>
+                <a href="#conclusions" class="text-gray-600 hover:text-indigo-600 transition duration-300">Висновки</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Контакти</a>
+            </div>
+
+            <!-- Кнопка мобільного меню -->
+            <button id="mobile-menu-button" class="md:hidden text-gray-700 focus:outline-none">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+
+        <!-- Мобільне меню -->
+        <div id="mobile-menu" class="md:hidden hidden bg-white shadow-lg">
+            <a href="#home" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Головна</a>
+            <a href="#about" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Про мене</a>
+            <a href="#evolution" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Еволюція (ПЛ)</a>
+            <a href="#analysis" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Аналіз (УА)</a>
+            <a href="#conclusions" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Висновки</a>
+            <a href="#contact" class="block px-6 py-3 text-gray-700 hover:bg-indigo-50">Контакти</a>
+        </div>
+    </header>
+
+    <!-- Основний контент -->
+    <main>
+
+        <!-- 1. Головна сторінка - Вступ -->
+        <section id="home" class="bg-indigo-50 min-h-screen flex items-center">
+            <div class="container mx-auto px-6 py-20 text-center">
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-6 leading-tight">
+                    Еволюція Професійної Освіти
+                </h1>
+                <p class="text-2xl md:text-3xl font-light text-indigo-700 mb-10">
+                    Досвід Польщі та співвідношення з українськими реформами
+                </p>
+                <!-- Додано більше інформації у вступ -->
+                <div class="max-w-4xl mx-auto text-left space-y-5">
+                    <p class="text-lg text-gray-700">
+                        Професійна освіта є фундаментом економічного розвитку держави, адже саме вона формує практичні навички та компетенції, необхідні для сучасного ринку праці. Якість підготовки робітничих кадрів безпосередньо впливає на конкурентоспроможність країни.
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        У XXI столітті країни Європи активно реформують свої освітні системи, пристосовуючи їх до нових соціально-економічних викликів, зокрема, до вимог Четвертої промислової революції (Industry 4.0). Це вимагає від закладів освіти не лише передачі знань, а й розвитку креативності, критичного мислення та цифрових навичок.
+                    </p>
+                    <p class="text-lg text-gray-700">
+                        Польща стала однією з тих держав, де професійно-технічна освіта пройшла масштабну еволюцію — від традиційних училищ до сучасних центрів дуального навчання, що поєднують теорію з багатомісячною практикою на реальних підприємствах. Цей досвід є особливо релевантним для України, яка прагне інтегруватися до європейського освітнього простору.
+                    </p>
+                    <p class="text-xl font-semibold text-indigo-800 mt-6 bg-indigo-100 p-4 rounded-lg border-l-4 border-indigo-500">
+                        Мета цього дослідження — проаналізувати ключові механізми успіху польських реформ, порівняти їх з українськими змінами та розробити конкретні рекомендації для прискорення модернізації української професійної освіти.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. Про мене (ОНОВЛЕНО) -->
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Про мене</h2>
+                <div class="flex flex-col md:flex-row items-center gap-10">
+                    <!-- Фото та ім'я -->
+                    <div class="flex-shrink-0 text-center md:w-1/3">
+                        <img src="https://vgpk.edu.ua/wp-content/uploads/2025/04/3-1.jpg" 
+                             alt="Фотографія Білоконь Катерини Григорівни" 
+                             onerror="this.onerror=null;this.src='https://placehold.co/250x250/e0e7ff/4f46e5?text=%D0%9A%D0%91';"
+                             class="rounded-full w-48 h-48 md:w-60 md:h-60 mx-auto object-cover shadow-lg border-4 border-indigo-300">
+                        <h3 class="text-2xl font-bold mt-6 text-gray-900">Білоконь Катерина Григорівна</h3>
+                        <p class="text-lg text-indigo-600">Студентка ВГПК, дослідниця освітніх технологій</p> <!-- Змінено роль -->
+                        <p class="text-sm text-gray-500 mt-2">Майбутній фахівець у сфері Професійної освіти та Цифрових технологій</p> <!-- Змінено фокус -->
+                    </div>
+                    <!-- Опис (Додано більше деталей про мою діяльність) -->
+                    <div class="md:w-2/3 space-y-6">
+                        <p class="text-xl text-gray-700">
+                            Я — студентка Вінницького міжрегіонального професійного коледжу (ВГПК). Мене захоплює потенціал <strong class="text-indigo-600">Професійної освіти</strong> та інтеграція <strong class="text-indigo-600">Цифрових технологій</strong> у навчальний процес. Я досліджую, як модернізувати систему, щоб вона відповідала вимогам сучасної економіки та формувала справді конкурентоспроможних фахівців.
+                        </p>
+                        <p class="text-lg text-gray-600 font-semibold">У рамках моєї дослідницької роботи я детально вивчаю польський досвід модернізації освіти, зосереджуючись на:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start text-lg">
+                                <svg class="w-5 h-5 text-indigo-600 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                <strong>Дуальна система:</strong> успішне впровадження моделі, що передбачає поєднання навчання в закладі освіти та оплачуваної роботи на підприємстві.
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-5 h-5 text-indigo-600 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                <strong>Партнерство:</strong> механізми ефективної взаємодії навчальних закладів із бізнес-спільнотою.
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-5 h-5 text-indigo-600 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                <strong>Фінансування:</strong> роль місцевих самоврядувань та європейських грантів у забезпеченні сучасної матеріально-технічної бази.
+                            </li>
+                            <li class="flex items-start text-lg">
+                                <svg class="w-5 h-5 text-indigo-600 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor">
+                                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />
+                                </svg>
+                                <strong>Кадри:</strong> підготовка педагогічних та майстрів виробничого навчання нової генерації, здатних працювати з інноваційними технологіями.
+                            </li>
+                        </ul>
+                        <p class="text-xl font-medium text-gray-800 bg-indigo-50 p-4 rounded-lg">
+                            Моя мета — застосувати ці знання на практиці, сприяючи діалогу між навчальними закладами та бізнесом, а також інтегрувати передові цифрові інструменти у мою майбутню професійну діяльність.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Еволюція в Польщі -->
+        <section id="evolution" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Еволюція Професійної Освіти в Польщі</h2>
+                <p class="text-lg text-center max-w-4xl mx-auto text-gray-700 mb-12">
+                    Польща, ставши членом Європейського Союзу, отримала доступ не лише до фінансових ресурсів, а й до єдиних європейських стандартів кваліфікацій. Це стало каталізатором для масштабної структурної та змістової реформи професійно-технічної освіти.
+                </p>
+                <!-- Компонент "часова лінія" -->
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- Вертикальна лінія -->
+                    <div class="absolute left-0 md:left-1/2 top-0 h-full w-1 md:w-0.5 bg-indigo-300 transform md:-translate-x-1/2"></div>
+                    
+                    <!-- Елемент 1 -->
+                    <div class="mb-12 ml-8 md:ml-0 relative">
+                        <div class="absolute left-0 md:left-1/2 top-1 w-4 h-4 bg-indigo-600 rounded-full transform -translate-x-1/2 md:-translate-x-1/2 border-4 border-gray-100"></div>
+                        <div class="md:w-1/2 md:pr-8 md:text-right p-4 rounded-lg bg-white shadow-md hover:shadow-xl transition duration-300">
+                            <h3 class="text-xl font-bold text-indigo-700">2004–2010 роки: Структурна Адаптація</h3>
+                            <p class="text-gray-700 mt-2">
+                                Основний фокус — інтеграція до ЄС. Проведено модернізацію навчальних програм, створено Національну рамку кваліфікацій, орієнтовану на компетенції. Ліквідовано неефективні заклади, запроваджено стандарти ЄС (EQF).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Елемент 2 -->
+                    <div class="mb-12 ml-8 md:ml-0 relative">
+                        <div class="absolute left-0 md:left-1/2 top-1 w-4 h-4 bg-indigo-600 rounded-full transform -translate-x-1/2 md:-translate-x-1/2 border-4 border-gray-100"></div>
+                        <div class="md:w-1/2 md:pl-8 md:ml-auto p-4 rounded-lg bg-white shadow-md hover:shadow-xl transition duration-300">
+                            <h3 class="text-xl font-bold text-indigo-700">2010–2015 роки: Впровадження Дуальності</h3>
+                            <p class="text-gray-700 mt-2">
+                                Запровадження елементів дуальної освіти (т. зв. "бранжових шкіл"). Активна співпраця шкіл і місцевих підприємств, які почали інвестувати у навчальні майстерні та надавати місця для стажування, розуміючи пряму вигоду від підготовки кадрів "під себе".
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Елемент 3 -->
+                    <div class="mb-12 ml-8 md:ml-0 relative">
+                        <div class="absolute left-0 md:left-1/2 top-1 w-4 h-4 bg-indigo-600 rounded-full transform -translate-x-1/2 md:-translate-x-1/2 border-4 border-gray-100"></div>
+                        <div class="md:w-1/2 md:pr-8 md:text-right p-4 rounded-lg bg-white shadow-md hover:shadow-xl transition duration-300">
+                            <h3 class="text-xl font-bold text-indigo-700">2015–2020 роки: Цифровізація та Інвестиції</h3>
+                            <p class="text-gray-700 mt-2">
+                                Активна цифровізація навчання, створення сучасних галузевих центрів професійного розвитку, оснащених новітнім обладнанням, часто за кошти ЄС. Збільшення автономії шкіл у формуванні частини навчальних планів.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Елемент 4 -->
+                    <div class="mb-12 ml-8 md:ml-0 relative">
+                        <div class="absolute left-0 md:left-1/2 top-1 w-4 h-4 bg-indigo-600 rounded-full transform -translate-x-1/2 md:-translate-x-1/2 border-4 border-gray-100"></div>
+                        <div class="md:w-1/2 md:pl-8 md:ml-auto p-4 rounded-lg bg-white shadow-md hover:shadow-xl transition duration-300">
+                            <h3 class="text-xl font-bold text-indigo-700">2020–дотепер: Гнучкість та Інновації</h3>
+                            <p class="text-gray-700 mt-2">
+                                Фокус на Soft Skills, STEM-освіті, онлайн-навчанні та інтеграції елементів штучного інтелекту. Розвиток освітніх кластерів (об'єднання шкіл, університетів і підприємств).
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- Додатковий блок про фінансування -->
+                <div class="mt-16 text-center max-w-4xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4">Ключовий Фактор Успіху: Фінансування</h3>
+                    <p class="text-lg font-medium text-gray-800 bg-indigo-100 border-l-4 border-indigo-500 p-6 rounded-lg">
+                        Вирішальну роль у польському успіху відіграло цільове фінансування з Європейського соціального фонду, яке дозволило оновити матеріальну базу на 90% та якісно підготувати викладачів. Додатковою перевагою стала децентралізація: заклади профтехосвіти передано під управління місцевих органів влади, що підвищило їхню зацікавленість у результаті.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Порівняльний аналіз -->
+        <section id="analysis" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-6">Порівняльний Аналіз з Україною</h2>
+                <p class="text-lg text-center max-w-4xl mx-auto text-gray-700 mb-12">
+                    Україна також активно реформує професійно-технічну освіту, орієнтуючись на європейський вектор. Обидві країни мають спільні цілі, проте відрізняються рівнем реалізації та фінансового забезпечення реформ:
+                </p>
+                <!-- Таблиця -->
+                <div class="shadow-xl rounded-lg overflow-hidden max-w-6xl mx-auto">
+                    <div class="overflow-x-auto">
+                        <table class="min-w-full divide-y divide-gray-200">
+                            <thead class="bg-indigo-600">
+                                <tr>
+                                    <th scope="col" class="px-6 py-4 text-left text-sm font-bold text-white uppercase tracking-wider">
+                                        Напрям
+                                    </th>
+                                    <th scope="col" class="px-6 py-4 text-left text-sm font-bold text-white uppercase tracking-wider">
+                                        Польща (досягнутий рівень)
+                                    </th>
+                                    <th scope="col" class="px-6 py-4 text-left text-sm font-bold text-white uppercase tracking-wider">
+                                        Україна (поточний вектор)
+                                    </th>
+                                </tr>
+                            </thead>
+                            <tbody class="bg-white divide-y divide-gray-200">
+                                <tr class="hover:bg-gray-50 transition duration-150">
+                                    <td class="px-6 py-4 text-md font-medium text-gray-900">Модель навчання</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Переважно Дуальна (глибока інтеграція роботи і навчання)</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Переважно теоретична, з пілотним впровадженням елементів дуальної освіти</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150">
+                                    <td class="px-6 py-4 text-md font-medium text-gray-900">Фінансування</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Місцеві бюджети, потужні гранти ЄС, приватні інвестиції підприємств</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Централізоване державне фінансування, міжнародна допомога на пілотні проєкти</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150">
+                                    <td class="px-6 py-4 text-md font-medium text-gray-900">Матеріальна база</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Модернізована, відповідає технологіям Industry 4.0</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Нерівномірна: сучасна в окремих центрах, застаріла у більшості закладів</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150">
+                                    <td class="px-6 py-4 text-md font-medium text-gray-900">Партнерство з бізнесом</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Активне та інституціоналізоване (договори, спільне управління)</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Розвивається, потребує системних механізмів підтримки</td>
+                                </tr>
+                                <tr class="hover:bg-gray-50 transition duration-150">
+                                    <td class="px-6 py-4 text-md font-medium text-gray-900">Престиж серед молоді</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Високий, гарантує працевлаштування та гідну зарплату</td>
+                                    <td class="px-6 py-4 text-md text-gray-700">Поступово зростає, але ще залишаються стереотипи</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <!-- Додатковий блок про виклики України -->
+                <div class="mt-12 max-w-4xl mx-auto">
+                    <h3 class="text-2xl font-bold text-gray-900 mb-4 text-center">Основні Виклики для України</h3>
+                    <ul class="space-y-4 text-gray-700">
+                        <li class="flex items-start text-lg bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                            <span class="font-bold text-red-600 mr-3 mt-1 flex-shrink-0">1.</span>
+                            <span class="font-medium"><strong>Фінансовий дефіцит:</strong></span> Нестача стабільного фінансування для оновлення застарілої матеріально-технічної бази.
+                        </li>
+                        <li class="flex items-start text-lg bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                            <span class="font-bold text-red-600 mr-3 mt-1 flex-shrink-0">2.</span>
+                            <span class="font-medium"><strong>Відтік кадрів:</strong></span> Низька мотивація педагогів та майстрів через неконкурентну заробітну плату, що ускладнює підготовку кадрів нової формації.
+                        </li>
+                        <li class="flex items-start text-lg bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                            <span class="font-bold text-red-600 mr-3 mt-1 flex-shrink-0">3.</span>
+                            <span class="font-medium"><strong>Слабка децентралізація:</strong></span> Недостатня автономія закладів та повільне залучення місцевих громад до управління освітою.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Висновки та перспективи -->
+        <section id="conclusions" class="py-20 bg-indigo-700 text-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Висновки та Рекомендації для України</h2>
+                <div class="max-w-4xl mx-auto space-y-8">
+                    <p class="text-lg text-indigo-100">
+                        Польська модель реформування професійної освіти показала, що ключовими факторами успіху є глибоке партнерство держави, бізнесу та місцевих громад, а також стабільні інвестиції у матеріально-технічну базу.
+                    </p>
+                    
+                    <h3 class="text-2xl font-bold text-white mb-4">Конкретні Рекомендації:</h3>
+                    <ul class="space-y-4">
+                        <li class="flex items-start text-lg bg-indigo-600 p-4 rounded-lg shadow-md">
+                            <svg class="w-6 h-6 text-yellow-300 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                            <span><strong>Запровадження ваучерної системи:</strong> Надання фінансових стимулів підприємствам, які беруть студентів на дуальне навчання, покриваючи частину витрат на їхню підготовку.</span>
+                        </li>
+                        <li class="flex items-start text-lg bg-indigo-600 p-4 rounded-lg shadow-md">
+                            <svg class="w-6 h-6 text-yellow-300 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.5v15m7.5-7.5h-15" />
+                            </svg>
+                            <span><strong>Створення регіональних кластерів:</strong> Формування освітньо-промислових об'єднань, де бізнес має прямий вплив на зміст навчальних програм і розподіл випускників.</span>
+                        </li>
+                        <li class="flex items-start text-lg bg-indigo-600 p-4 rounded-lg shadow-md">
+                            <svg class="w-6 h-6 text-yellow-300 mr-3 mt-1 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span><strong>Децентралізація фінансування:</strong> Передача більших повноважень місцевим громадам щодо управління та фінансування ПТО, з одночасним забезпеченням базових державних стандартів.</span>
+                        </li>
+                    </ul>
+                    <p class="text-xl font-semibold bg-white text-indigo-800 p-6 rounded-lg shadow-lg">
+                        Успіх України в реформуванні професійної освіти залежить від рішучості у впровадженні цих системних змін та від готовності бізнесу стати повноцінним партнером освітнього процесу. Це шлях до якісного оновлення робочої сили та економічного підйому країни.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Як з нами зв'язатись -->
+        <section id="contact" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl md:text-4xl font-bold text-center text-gray-900 mb-12">Як З Нами Зв’язатись</h2>
+                <div class="max-w-4xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10">
+                    <!-- Контактна інформація -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">📬 Контактна інформація:</h3>
+                        <div class="space-y-4 text-lg text-gray-700">
+                            <p>
+                                <strong class="text-gray-900">Ім’я:</strong><br>
+                                Білоконь Катерина Григорівна
+                            </p>
+                            <p>
+                                <strong class="text-gray-900">Електронна пошта:</strong><br>
+                                <a href="mailto:katebilokon2@gmail.com" class="text-indigo-600 hover:underline">katebilokon2@gmail.com</a>
+                            </p>
+                            <p>
+                                <strong class="text-gray-900">Телефон:</strong><br>
+                                <a href="tel:+380688328093" class="text-indigo-600 hover:underline">+380 68 832 80 93</a>
+                            </p>
+                            <p>
+                                <strong class="text-gray-900">Адреса:</strong><br>
+                                вул. Нагірна 13, Вінниця, Вінницька область
+                            </p>
+                        </div>
+                    </div>
+                    <!-- Соціальні мережі -->
+                    <div class="bg-gray-50 p-8 rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold text-gray-900 mb-6">💬 Соціальні мережі:</h3>
+                        <div class="space-y-4">
+                            <!-- Telegram -->
+                            <a href="https://t.me/rinasgi" target="_blank" rel="noopener noreferrer" 
+                               class="flex items-center justify-center w-full px-6 py-3 bg-blue-500 text-white rounded-lg font-semibold shadow-md hover:bg-blue-600 transition duration-300">
+                                <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.78,18.65l.28-4.23c.05-.73-.24-1.42-.77-1.9L4,8.22l16-6.42L9.78,18.65z M19.45,5.54L5.54,11.5l3.69,1.71l5.57-4.43c.31-.24.72-.04.8,0.33c0.04,0.18-0.06,0.36-0.22,0.47l-4.43,3.54L19.45,5.54z"/></svg>
+                                Telegram (@rinasgi)
+                            </a>
+                            <!-- Facebook -->
+                            <a href="https://www.facebook.com/share/175Sq52AsH/" target="_blank" rel="noopener noreferrer" 
+                               class="flex items-center justify-center w-full px-6 py-3 bg-blue-700 text-white rounded-lg font-semibold shadow-md hover:bg-blue-800 transition duration-300">
+                                <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" clip-rule="evenodd" /></svg>
+                                Facebook
+                            </a>
+                            <!-- Instagram -->
+                            <a href="https://www.instagram.com/_katixss_7?igsh=MWc4MTVzMzl5d3VseA==" target="_blank" rel="noopener noreferrer" 
+                               class="flex items-center justify-center w-full px-6 py-3 bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 text-white rounded-lg font-semibold shadow-md hover:opacity-90 transition duration-300">
+                                <svg class="w-6 h-6 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10s10-4.477 10-10S17.523 2 12 2zm0 16c-3.314 0-6-2.686-6-6s2.686-6 6-6s6 2.686 6 6s-2.686 6-6 6zm0-10c-2.21 0-4 1.79-4 4s1.79 4 4 4s4-1.79 4-4s-1.79-4-4-4zm6.5-3c-.828 0-1.5.672-1.5 1.5s.672 1.5 1.5 1.5s1.5-.672 1.5-1.5S19.328 5 18.5 5z" clip-rule="evenodd" /></svg>
+                                Instagram
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Футер -->
+    <footer class="bg-gray-800 text-gray-300 text-center p-8 mt-16">
+        <p class="mb-2">© 2025 Білоконь Катерина Григорівна. Всі права захищено.</p>
+        <p class="text-sm text-gray-400">Сайт присвячений реформуванню професійної освіти.</p>
+    </footer>
+
+    <!-- Скрипт для мобільного меню -->
+    <script>
+        const menuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        // Відкриття/закриття меню
+        menuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Закриття меню при кліку на посилання
+        mobileMenu.addEventListener('click', (e) => {
+            if (e.target.tagName === 'A') {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+
+        // Закриття меню при кліку на посилання в основній навігації (для плавності)
+        document.querySelectorAll('header nav a').forEach(link => {
+            link.addEventListener('click', () => {
+                // Це просто для того, щоб меню закривалось, якщо воно відкрите
+                // На десктопі воно і так не видиме
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+    </script>
+
+</body>
+</html>
